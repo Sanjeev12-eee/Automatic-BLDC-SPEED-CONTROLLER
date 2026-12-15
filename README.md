@@ -5,8 +5,8 @@ This document explains the system architecture of the Automatic Temperature-Base
 The following documents describe the planning and design of this project:
 
 1. [Project Overview](documentation/01_Project_Overview.md)
-2. [System Requirements](documentation/02_System_Requirements.md)
-3. [System Architecture](documentation/03_System_Architecture.md)
+2. [System Requirements](documentation/02_system_requirements.md)
+3. [System Architecture](documentation/03_system_arcchitecture.md)
 
 ## Project Status
 
