@@ -1,0 +1,22 @@
+
+# ESP32 and embedded development
+*.o
+*.elf
+*.bin
+*.hex
+
+# Temporary files
+*.tmp
+*.log
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment secrets
+.env
+.env.*
+
+# Operating system files
+.DS_Store
+Thumbs.db
